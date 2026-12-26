@@ -88,6 +88,8 @@ EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)
 SELECT ...
 ```
 
+> **Before capturing plans:** PostgreSQL's `EXPLAIN ANALYZE` runs the statement, so it can modify data, invoke functions with side effects, and consume production resources. Start with plain `EXPLAIN` if execution is not safe. Collect actual timings on a representative test database or an explicitly approved workload. See the [PostgreSQL EXPLAIN documentation](https://www.postgresql.org/docs/current/sql-explain.html).
+
 ### MySQL
 
 - traditional/tabular `EXPLAIN`
